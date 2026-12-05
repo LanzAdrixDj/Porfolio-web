@@ -83,12 +83,6 @@ My Portfolio/
 |---|---|---|
 | Accent gradient | `#2563EB` to `#4F46E5` | `#60A5FA` to `#818CF8` |
 
-## Contact
-
-- Email: [your email]
-- GitHub: [your link]
-- Facebook: [your link]
-
 ## Development Notes
 
 I built this portfolio as a learning project. I used Claude (an AI assistant by Anthropic) as a tutor and coding guide, to learn how to set up Tailwind CSS, structure the sections, and fix errors. I wrote the content, chose the design direction and colors, tested everything in the browser, and made the project my own by customizing it and committing each step with Git.
